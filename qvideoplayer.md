@@ -1,3 +1,5 @@
+An advanced video player.
+
 ## input messages
 message | values | description | status
 ----|----|----|----
