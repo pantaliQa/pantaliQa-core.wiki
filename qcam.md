@@ -1,0 +1,1 @@
+A simple cam grabber. By default it read /dev/video0 device. Message to read others device must be implemented
