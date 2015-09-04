@@ -9,6 +9,7 @@ pantaliQa-core is the new version of pantaliQa without the gui part, designed to
 * [[qcam|qcam]]
 * [[qimage|qimage]]
 * [[qtext|qtext]]
+* [[qaudio|qaudio]]
 
 ## Effects
 * qfreior
@@ -19,8 +20,8 @@ pantaliQa-core is the new version of pantaliQa without the gui part, designed to
 * [[qfx-pixelate|qfx-pixelate]]
 
 ## Process
-* repetition
-* videobuffer
+* [[qrepetition|qrepetition]]
+* [[qvideobuffer|qvideobuffer]]
 
 ## Output
 * qscreen
