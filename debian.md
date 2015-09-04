@@ -1,5 +1,7 @@
-In Debian/Ubuntu is very simple. Do you need to install the packages:
+You need to install the packages:
 * puredata
 * gem
 * pd-purepd
 * pd-mapping
+
+In other to use loopback you must first install the kernel module v4l2loopback.
