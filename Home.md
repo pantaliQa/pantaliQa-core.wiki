@@ -7,15 +7,16 @@ pantaliQa-core is the new version of pantaliQa without the gui part, designed to
 ## Source
 * [[qvideoplayer|qvideoplayer]] 
 * [[qcam|qcam]]
-* [[qforms|qforms]]
 * [[qimage|qimage]]
 * [[qtext|qtext]]
 
 ## Effects
 * qfreior
-
-## Transitions
-* transitions
+* [[qfx-blur|qfx-blur]]
+* [[qfx-laplace|qfx-lapplace]] 
+* [[qfx-led|qfx-led]]
+* [[qfx-lighttunnel|qfx-lightunnel]]
+* [[qfx-pixelate|qfx-pixelate]]
 
 ## Process
 * repetition
@@ -24,4 +25,5 @@ pantaliQa-core is the new version of pantaliQa without the gui part, designed to
 ## Output
 * qscreen
 * qwin
-* v4l2loopback
+* v4l2loopback-global
+* v4l2loopback-local
