@@ -3,5 +3,6 @@ You need to install the packages:
 * gem
 * pd-purepd
 * pd-mapping
+* pd-list-abs
 
 In other to use loopback you must first install the kernel module v4l2loopback.
