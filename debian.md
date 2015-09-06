@@ -4,5 +4,6 @@ You need to install the packages:
 * pd-purepd
 * pd-mapping
 * pd-list-abs
+* pd-cyclone
 
 In other to use loopback you must first install the kernel module v4l2loopback.
