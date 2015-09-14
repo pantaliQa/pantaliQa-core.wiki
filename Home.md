@@ -26,5 +26,6 @@ pantaliQa-core is the new version of pantaliQa without the gui part, designed to
 ## Output
 * qscreen
 * qwin
-* v4l2loopback-global
-* v4l2loopback-local
+
+# Notes on how pantaliQa lib works
+* first created source is on top of the others in the output window (currently is not possible to change that, make a feature request if you want to change that behaviour)
